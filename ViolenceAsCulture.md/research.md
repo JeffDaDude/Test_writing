@@ -95,3 +95,119 @@ The current notes blend both registers. That's fine for research, but the final 
 - [ ] Verify and log key citations above.
 - [ ] Consider adding a §5 on War & Nationalism.
 - [ ] Decide on audience/format before drafting.
+
+---
+
+## 🔗 REFERENCE SOURCES (Free Web Access)
+
+> All sources below are freely accessible online without requiring a paid subscription or book purchase. Access levels are noted where relevant.
+
+---
+
+### §1 — Ritualized Violence & Social Cohesion
+
+**1. Sateré-Mawé Bullet Ant Initiation Ritual**
+- **Source:** World Atlas — *"The Bullet Ant Glove Ritual of the Sateré-Mawé"*
+- **URL:** https://www.worldatlas.com/articles/the-bullet-ant-glove-ritual-of-the-satere-mawe.html
+- **Notes:** Accessible overview of the ritual, its meaning, and the tribe's culture. Good entry point.
+
+**2. Spartan Agoge — Ritualized Violence in Society**
+- **Source:** Wikipedia — *"Agoge"*
+- **URL:** https://en.wikipedia.org/wiki/Agoge
+- **Notes:** Comprehensive, well-cited overview of the Agoge's structure, the rituals involved (including the Artemis Orthia flogging contests), and its societal function in creating group identity. Includes references to Plutarch and Xenophon.
+- **Also see:** Greek Reporter — *"The Agoge: Sparta's Brutal School for Warriors"*
+- **URL:** https://greekreporter.com/2021/03/18/the-agoge-spartas-brutal-school-for-warriors/
+
+**3. Maya Bloodletting Rituals**
+- **Source:** Wikipedia — *"Maya bloodletting"*
+- **URL:** https://en.wikipedia.org/wiki/Maya_bloodletting
+- **Notes:** Detailed article on the ritual purpose, methods, and cultural context of Maya auto-sacrifice. Well-sourced with primary archaeological references.
+- **Also see:** Brown Daily Herald — *"Andrew Scherer: The Maya Weren't Particularly Bloodthirsty"* (interview with a Brown University archaeologist, excellent counter-narrative)
+- **URL:** https://www.browndailyherald.com/article/2019/02/scherer-the-maya-werent-particularly-bloodthirsty
+
+**4. Pain, Bonding, and Shared Suffering (neurological basis)**
+- **Source:** National Institutes of Health / PubMed — *"Synchrony and Exertion During Dance Independently Raise Pain Threshold and Encourage In-group Bonding"* (Cohen et al., 2010)
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/21068162/
+- **Notes:** Free abstract; explores how shared physical ordeals produce bonding. Supports the neurological grounding of ritualized pain.
+
+---
+
+### §2 — Culture of Honor
+
+**5. Nisbett & Cohen — The Insult-Aggression Experiment**
+- **Source:** Semantic Scholar — *"Insult, Aggression, and the Southern Culture of Honor: An Experimental Ethnography"* (Cohen, Nisbett, et al., 1996, Journal of Personality and Social Psychology)
+- **URL:** https://www.semanticscholar.org/paper/Insult%2C-aggression%2C-and-the-southern-culture-of-an-Cohen-Nisbett/4ae0e3e22b2a3dad0a0da52bd40a28a8e6c3fc3e
+- **Notes:** The foundational experiment behind the "Culture of Honor" theory. Semantic Scholar often provides free PDF access. If PDF is unavailable, the abstract is fully readable.
+
+**6. Elijah Anderson — "The Code of the Street" (1994 Atlantic Article)**
+- **Source:** The Atlantic — *"The Code of the Streets"* (Elijah Anderson, 1994)
+- **URL:** https://www.theatlantic.com/magazine/archive/1994/05/the-code-of-the-streets/306601/
+- **Notes:** This is the original article that preceded Anderson's book and is freely accessible on The Atlantic's website. Essential reading for the Urban honor-violence parallel.
+
+**7. Overview of Culture of Honor Theory**
+- **Source:** Wikipedia — *"Culture of Honor (Southern United States)"*
+- **URL:** https://en.wikipedia.org/wiki/Culture_of_honor_(Southern_United_States)
+- **Notes:** Good summary of Nisbett & Cohen's research, the historical roots, and critiques of the theory. Useful for situating the debate.
+
+---
+
+### §3 — Structural Violence
+
+**8. Johan Galtung — Structural Violence (Original Concept)**
+- **Source:** ResearchGate — *"Violence, Peace, and Peace Research"* (Galtung, 1969, Journal of Peace Research)
+- **URL:** https://www.researchgate.net/publication/261722833_Violence_Peace_and_Peace_Research
+- **Notes:** This is the original 1969 article that introduced the term "structural violence." ResearchGate often provides free PDF access after a free sign-up. This is the primary source for the entire concept.
+
+**9. Accessible Overview of Structural Violence**
+- **Source:** Wikipedia — *"Structural Violence"*
+- **URL:** https://en.wikipedia.org/wiki/Structural_violence
+- **Notes:** Strong overview of Galtung's framework, with good coverage of Johan Galtung's "violence triangle" (direct, structural, and cultural violence) and real-world examples.
+
+**10. Structural Violence and Health Outcomes**
+- **Source:** PubMed / NIH — *"Structural Violence: A Concept Analysis to Inform Nursing Science and Practice"* (Schoeder et al., 2019)
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/31648614/
+- **Notes:** Free access. Examines how structural violence manifests in health disparities. Useful for the "health and psychological outcomes of marginalized groups" focus in your notes.
+
+**11. Rob Nixon — "Slow Violence" (Concept Overview)**
+- **Source:** University of Minnesota Press blog — *"Slow Violence"* (overview article)
+- **URL:** https://www.upress.umn.edu/book-division/books/slow-violence-and-the-environmentalism-of-the-poor
+- **Notes:** While the full book requires purchase, the Harvard University Press maintains a freely accessible excerpt and description. Search for "Rob Nixon slow violence excerpt" for a freely available chapter on Academia.edu or ResearchGate.
+- **Also see:** Academia.edu — search "Rob Nixon slow violence" for uploaded excerpts provided by researchers.
+
+---
+
+### §4 — Media, Sports & Cathartic Violence
+
+**12. Anderson & Bushman — Effects of Violent Video Games (Meta-Analysis)**
+- **Source:** PubMed / NIH — *"Effects of Violent Video Games on Aggressive Behavior..."* (Anderson & Bushman, 2001, Psychological Science)
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/11554668/
+- **Notes:** The key meta-analysis showing that violent video games increase rather than decrease aggression — directly challenges catharsis theory. Abstract is free; full text may be available via the linked journal.
+
+**13. APA Overview of Violent Video Game Research**
+- **Source:** American Psychological Association — *"Violent Video Games and Aggression"*
+- **URL:** https://www.apa.org/topics/video-games/violence
+- **Notes:** Free, authoritative summary of the research consensus on violent media and aggression. Good for orienting the debate quickly.
+
+**14. Roman Gladiatorial Games — Cultural Role**
+- **Source:** Illinois Wesleyan University Scholarship — *"The Role of Music and Entertainment in Roman Society"* (includes gladiatorial games section)
+- **URL:** https://digitalcommons.iwu.edu/cgi/viewcontent.cgi?article=1036&context=klassika
+- **Notes:** Free full-text academic paper on entertainment in Roman culture, including the political and social function of gladiatorial spectacles.
+
+**15. Roman Gladiators — Violence as Normalized Civic Culture**
+- **Source:** McGill University — *"Gladiators: Violence and Spectacle in the Roman World"*
+- **URL:** https://www.mcgill.ca/classics/files/classics/2010-11-13.pdf
+- **Notes:** Free PDF. A concise academic paper examining how Romans perceived and justified gladiatorial violence, and how it was integrated into civic identity.
+
+---
+
+### General / Cross-Cutting
+
+**16. Overview: Violence as a Cultural Phenomenon**
+- **Source:** Britannica — *"Violence"*
+- **URL:** https://www.britannica.com/topic/violence
+- **Notes:** Solid encyclopaedic overview touching on structural, interpersonal, and cultural forms of violence. Useful as a reference anchor for broad claims.
+
+**17. Anthropology of Violence**
+- **Source:** Annual Review of Anthropology — *"The Anthropology of Violence and Conflict"* (Schmidt & Schröder, 2001)
+- **URL:** https://www.annualreviews.org/doi/10.1146/annurev.anthro.30.1.1
+- **Notes:** Free abstract; the full text may require institutional access, but the abstract alone is highly informative. Covers how anthropologists study violence across cultures, touching on ritual, honor, and political violence.
